@@ -1,0 +1,6 @@
+---
+description: Lean engineering rules and stop conditions for all coding tasks
+alwaysApply: true
+---
+
+Follow all rules in `AGENTS.md` at the repository root (and any global lean engineering rules) before planning, editing, reviewing, or declaring completion.
