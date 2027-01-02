@@ -1,14 +1,14 @@
 {
-  "name": "lean-agent-kit",
-  "displayName": "Lean Agent Kit",
-  "version": "1.0.0",
+  "name": "agent-kit",
+  "displayName": "Agent Kit",
+  "version": "1.1.0",
   "description": "AI 编程防膨胀与干净工作流工具包：约 30 行通用工程宪法 + 立项预检与存量瘦身双正交技能。Lean engineering rules, playbook, and orthogonal skills for keeping AI-assisted codebases clean.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "GUBAI (谷白)"
   },
   "homepage": "https://gubai.co",
-  "repository": "https://github.com/lee890720/lean-agent-kit",
+  "repository": "https://github.com/lee890720/agent-kit",
   "suggestedPrompts": [
     "用 project-bootstrap 帮我做新项目立项预检、5 分钟探针并初始化极简规范骨架",
     "用 project-slimming 对当前项目做一次纯只读的架构减法与复杂度体检",

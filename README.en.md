@@ -1,4 +1,4 @@
-# Lean Agent Kit
+# Agent Kit
 
 > **~30-line universal engineering rules + 2 orthogonal agent skills + a concise human playbook.** Pure declarative Markdown with zero install scripts, zero runtime dependencies, cross-OS, and cross-agent — built to keep AI-assisted codebases clean, minimal, and verifiable from day one.
 
@@ -6,11 +6,11 @@
 
 ---
 
-## Why Lean Agent Kit?
+## Why Agent Kit?
 
 AI coding agents write code fast — and without clear guardrails, they accumulate complexity ten times faster: endless self-audit patch loops, heavy automation before validating real demand, sycophantic workarounds when prerequisites fail, and duplicated rules drifting across repositories.
 
-Instead of thousands of words of prose or intrusive install scripts, `lean-agent-kit` ships **short, verifiable boundaries and three hard stop lines**:
+Instead of thousands of words of prose or intrusive install scripts, `agent-kit` ships **short, verifiable boundaries and three hard stop lines**:
 
 1. **5-Minute Probe Line**: Before committing to unfamiliar ecosystems, risky assumptions, or heavy automation, run a 5-minute minimal probe or small manual validation. Stop and raise a red flag if prerequisites fail.
 2. **`0 P0 / 0 P1` Freeze Line**: After a large change, run one focused diff-only review. Fix only reproducible `P0/P1` issues, freeze `P2`, and ship immediately at `0 P0 / 0 P1`.
@@ -21,7 +21,7 @@ Instead of thousands of words of prose or intrusive install scripts, `lean-agent
 ## Repository Layout
 
 ```text
-lean-agent-kit/
+agent-kit/
 ├── plugin.json                         # Native Antigravity plugin manifest
 ├── .claude-plugin/plugin.json          # Native Claude Code plugin manifest
 ├── assets/logo.svg                     # Minimal vector logo
@@ -53,8 +53,8 @@ This repository ships **no script that mutates your home directory**. Pick the n
 
 | Tool / Ecosystem | Setup | Result |
 | :--- | :--- | :--- |
-| **Open Skills CLI** | `npx skills add lee890720/lean-agent-kit` | Installs `project-bootstrap` and `project-slimming` |
-| **Antigravity** | Place or link this repo under global or workspace `plugins/lean-agent-kit` | Auto-loads the canonical `rules/AGENTS.md` plus both progressive skills |
+| **Open Skills CLI** | `npx skills add lee890720/agent-kit` | Installs `project-bootstrap` and `project-slimming` |
+| **Antigravity** | Place or link this repo under global or workspace `plugins/agent-kit` | Auto-loads the canonical `rules/AGENTS.md` plus both progressive skills |
 | **Codex** | Install or symlink `skills/project-bootstrap` and `skills/project-slimming`; reference `templates/en/AGENTS.md` or `rules/AGENTS.md` | Single source of truth shared across agents |
 | **Claude Code** | Load as a plugin (`.claude-plugin/plugin.json`) or add [templates/bridges/CLAUDE.md](templates/bridges/CLAUDE.md) | Zero-copy `@AGENTS.md` bridge and both skills |
 | **Cursor / GitHub Copilot** | Copy [lean-engineering.mdc](templates/bridges/lean-engineering.mdc) to `.cursor/rules/` or [copilot-instructions.md](templates/bridges/copilot-instructions.md) to `.github/` | Points every tool to the root `AGENTS.md` |
@@ -80,3 +80,7 @@ Day-to-day coding, bug fixing, and delivery are guarded directly by the always-o
 ## License
 
 [MIT License](LICENSE) · Maintained by **[GUBAI (谷白)](https://gubai.co)**.
+
+## Related Projects
+
+[agent-kit](https://github.com/lee890720/agent-kit) · [agent-vpn](https://github.com/lee890720/agent-vpn) · [agent-box](https://github.com/lee890720/agent-box)

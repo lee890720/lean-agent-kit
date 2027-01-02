@@ -1,4 +1,4 @@
-# Lean Agent Kit｜AI 编程防膨胀与干净工作流工具包
+# Agent Kit｜AI 编程防膨胀与干净工作流工具包
 
 > **约 30 行通用工程宪法 + 2 个正交技能 + 4 篇 3 分钟科普短文**。纯声明式 Markdown，零安装脚本、零依赖、跨操作系统、跨 AI Agent，帮你把项目从立项到演进始终保持清爽、纯净、守规矩。
 
@@ -10,7 +10,7 @@
 
 AI 写代码的速度极快，但没有护栏时，**它堆积复杂度的速度同样快十倍**：无限“自审→打补丁→引新 Bug”循环、未验证价值就铺重型自动化、盲目硬凑视觉/建模结果、以及每个仓库各抄一遍规则导致的漂移。
 
-`lean-agent-kit` 不提供动辄五千字的教条，也不提供侵略性安装脚本；它只提供**短、准、可核验的硬边界与三条救命停止线**：
+`agent-kit` 不提供动辄五千字的教条，也不提供侵略性安装脚本；它只提供**短、准、可核验的硬边界与三条救命停止线**：
 
 1. **5 分钟前提探针线**：陌生生态、高风险假设或重投入自动化前，先做 5 分钟最小实证或手工试跑；行不通立刻亮红灯止损。
 2. **`0 P0 / 0 P1` 封板停表线**：大改后仅做一次聚焦差分终审，只修可复现 `P0/P1`、冻结 `P2`，达到零高危立即封板，终结无限自审。
@@ -21,7 +21,7 @@ AI 写代码的速度极快，但没有护栏时，**它堆积复杂度的速度
 ## 三态同源结构（零重复、零侵入）
 
 ```text
-lean-agent-kit/
+agent-kit/
 ├── plugin.json                         # Antigravity 原生 Plugin 清单
 ├── .claude-plugin/plugin.json          # Claude Code 原生 Plugin 清单
 ├── assets/logo.svg                     # 极简矢量图标
@@ -57,8 +57,8 @@ lean-agent-kit/
 
 | 工具 / 生态 | 推荐接入方式 | 效果 |
 | :--- | :--- | :--- |
-| **开放 Skills 生态** | `npx skills add lee890720/lean-agent-kit` | 自动安装 `project-bootstrap` 与 `project-slimming` 两个正交技能 |
-| **Antigravity** | 将本仓库作为原生 Plugin 放入全局或工作区 `plugins/lean-agent-kit` | 一次挂载，自动加载约 30 行 `rules/AGENTS.md` + 2 个按需披露技能 |
+| **开放 Skills 生态** | `npx skills add lee890720/agent-kit` | 自动安装 `project-bootstrap` 与 `project-slimming` 两个正交技能 |
+| **Antigravity** | 将本仓库作为原生 Plugin 放入全局或工作区 `plugins/agent-kit` | 一次挂载，自动加载约 30 行 `rules/AGENTS.md` + 2 个按需披露技能 |
 | **Codex** | 通过内置技能安装器或目录软链挂载 `skills/project-bootstrap` 与 `skills/project-slimming`；全局或项目 `AGENTS.md` 引用 `rules/AGENTS.md` | 与 Antigravity 共享同一权威源，零漂移 |
 | **Claude Code** | 作为 Plugin 安装（已内置 `.claude-plugin/plugin.json`），或在项目根目录放 [templates/bridges/CLAUDE.md](templates/bridges/CLAUDE.md) | 零复制读取 `AGENTS.md` 与双技能 |
 | **Cursor / GitHub Copilot** | 复制 [lean-engineering.mdc](templates/bridges/lean-engineering.mdc) 至 `.cursor/rules/` 或 [copilot-instructions.md](templates/bridges/copilot-instructions.md) 至 `.github/` | 统一指向根目录 `AGENTS.md` |
@@ -91,3 +91,7 @@ lean-agent-kit/
 ## 开源协议与署名
 
 本项目采用 [MIT License](LICENSE) 开源。由 **[GUBAI (谷白)](https://gubai.co)** 维护发布。
+
+## 相关开源项目
+
+[agent-kit](https://github.com/lee890720/agent-kit) · [agent-vpn](https://github.com/lee890720/agent-vpn) · [agent-box](https://github.com/lee890720/agent-box)
